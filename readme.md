@@ -1,5 +1,34 @@
-#  About Me:
-# Pipal Deka<br><br>First-year engineering student exploring cybersecurity, IoT, embedded systems, and Linux.<br><br>Most of my time currently goes into building things and breaking them. I'm particularly interested in network security, wireless systems, and understanding how technology works below the abstraction layers.<br><br>### Current Focus<br><br>* Building a small cyber range for learning attack and defense techniques<br>* Learning Linux system administration and networking fundamentals<br>* Exploring ESP32 development with ESP-IDF<br>* Studying IoT security and wireless communications<br>* Improving my C, Python, and Bash scripting skills<br><br>### Things I've Worked On<br><br>* ESP32-based projects<br>* Linux system configuration and troubleshooting<br>* Network simulation with Mininet<br>* NCC website redesign concepts<br>* Various programming assignments and automation scripts<br><br>### Interests<br><br>* Network Security<br>* Embedded Systems<br>* IoT<br>* Open Source Software<br>* Linux<br>* Self-hosting<br>* Cloud Infrastructure<br><br>### Tech Stack<br><br>**Languages**<br><br>C • C++ • Python • Bash • PowerShell<br><br>**Platforms & Tools**<br><br>Linux • Docker • ESP32 • Arduino • Git<br><br>**Networking & Infrastructure**<br><br>Nginx • Apache • Tomcat • Ansible<br><br>**Databases**<br><br>MySQL • SQL Server<br><br>### Contact<br><br>* LinkedIn: linkedin.com/in/pipal-deka-0a1808190<br>* Reddit: reddit.com/user/u/Big-Researcher3837<br>* Email: [21pipal.deka@gmail.com](mailto:21pipal.deka@gmail.com)<br>
+# Pipal Deka
+
+Third-year engineering student exploring cybersecurity, IoT, embedded systems, and Linux.
+
+Most of my time currently goes into building things and breaking them. I'm particularly interested in network security, wireless systems, and understanding how technology works below the abstraction layers.
+
+## Current Focus
+
+* Building a small cyber range for learning attack and defense techniques
+* Learning Linux system administration and networking fundamentals
+* Exploring ESP32 development with ESP-IDF
+* Studying IoT security and wireless communications
+* Improving my C, Python, and Bash scripting skills
+
+## Things I've Worked On
+
+* ESP32-based projects
+* Linux system configuration and troubleshooting
+* Network simulation with Mininet
+* NCC website redesign concepts
+* Various programming assignments and automation scripts
+
+## Interests
+
+* Network Security
+* Embedded Systems
+* IoT
+* Open Source Software
+* Linux
+* Self-hosting
+* Cloud Infrastructure
 
 
 # 💻 Tech Stack:
